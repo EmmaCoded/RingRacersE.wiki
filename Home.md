@@ -29,7 +29,7 @@ Online and configuration:
 
 Other:
 - [Windows 7 and the 32-bit build](Windows-7-and-32-bit)
-- [Small fixes](Small-Fixes): floor sprites on slopes, damaged ban file, window focus.
+- [Small fixes](Small-Fixes): floor sprites on slopes, damaged ban file, window focus, cheaper state changes.
 - [Developer options](Developer-Options): test options, command line switches and log tags.
 
 ## Where the new code is
