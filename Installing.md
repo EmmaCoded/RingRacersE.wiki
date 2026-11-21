@@ -27,13 +27,15 @@ Settings are saved in `ringconfigE.cfg`; profiles and records are shared with th
 ## Linux
 
 1. Download `RingRacersE-2.4E-linux-x86_64.tar.gz` and extract it.
-2. Open a terminal in the extracted `RingRacersE` folder and type:
+2. Double-click **1 - Install Ring Racers E**. A window shows the progress; it installs to `~/Games/RingRacersE`,
+   adds "Ring Racers E" to the menu (Games) and the desktop, and downloads the official game if you do not have
+   it. No password is needed. The first time, your file manager may ask whether you trust the launcher: choose
+   "Trust and Launch" (or "Run"). If double-click does nothing, right-click the file, Properties, Permissions,
+   and allow executing it.
+3. Double-click **2 - Play Ring Racers E** (it also works from the extracted folder without installing), or run
+   "Ring Racers E" from the menu.
 
-       sh install.sh
-
-   It installs to `~/Games/RingRacersE` and adds "Ring Racers E" to the menu (Games) and the desktop. No
-   password is needed.
-3. Run "Ring Racers E" from the menu.
+If you prefer a terminal: `sh install.sh` in the extracted `RingRacersE` folder.
 
 **Game data:** the launcher uses the files of the official Ring Racers Flatpak
 ([Flathub](https://flathub.org/apps/org.kartkrew.RingRacers)) if it is installed, or `bios.pk3` and the `data`
@@ -46,15 +48,17 @@ system: glibc, the video drivers (OpenGL), X11/Wayland, ALSA/PulseAudio and libs
 
 | File | What it does |
 |---|---|
+| `1 - Install Ring Racers E` | Double-click launcher for `install.sh` |
+| `2 - Play Ring Racers E` | Double-click launcher for `RingRacersE.sh` |
 | `install.sh` | Installs or updates Ring Racers E for your user (menu and desktop icons) |
-| `uninstall.sh` | Removes Ring Racers E (your settings and replays are kept) |
+| `uninstall.sh` | Removes Ring Racers E (your settings and replays are kept). Also in the menu as "Ring Racers E - Uninstall" |
 | `RingRacersE.sh` | Starts the game (also works without installing) |
 | `OpenGameFolder.sh` | Opens `~/.ringracers`: mods (`addons`), logs and settings. Also in the menu as "Ring Racers E - Folder (mods and logs)" |
 
 Settings, replays, mods and logs are in `~/.ringracers` (a hidden folder: Ctrl+H in the file manager). The
 official Flatpak keeps its own settings in `~/.var/app/org.kartkrew.RingRacers/.ringracers`.
 
-**Uninstall:** `sh ~/Games/RingRacersE/uninstall.sh`. It does not remove the official Flatpak; to remove it
+**Uninstall:** menu (Games) > **Ring Racers E - Uninstall** (it asks first), or `sh ~/Games/RingRacersE/uninstall.sh`. It does not remove the official Flatpak; to remove it
 too: `flatpak uninstall --user org.kartkrew.RingRacers`.
 
 ## Minimum requirements
