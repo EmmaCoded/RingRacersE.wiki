@@ -35,6 +35,10 @@ Settings are saved in `ringconfigE.cfg`; profiles and records are shared with th
 3. Double-click **2 - Play Ring Racers E** (it also works from the extracted folder without installing), or run
    "Ring Racers E" from the menu.
 
+Every launcher comes twice, as a `.desktop` file and as a `.sh` file with the same name: use the one your file manager runs
+with a double-click (some, like Trinity in Q4OS, reject the `.desktop` ones). The `.sh` launchers for install and uninstall open
+their own terminal window.
+
 If you prefer a terminal: `sh install.sh` in the extracted `RingRacersE` folder.
 
 **Game data:** the launcher uses the files of the official Ring Racers Flatpak
