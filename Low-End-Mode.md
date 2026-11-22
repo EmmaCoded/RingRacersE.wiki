@@ -66,6 +66,7 @@ Each change below says why it does not change the race. Numbers are measurements
 |---|---|
 | Bot AI (including one A* search per bot) runs 1 tic in 2, staggered by player. On the other tic the bot repeats its last input **without** one-shot buttons (item use): only steering, accelerate, brake and drift. | At 35 tics per second, one tic of delay is not noticeable, and repeating one-shot buttons would use items twice. |
 | The bot waypoint search (about 18 ms per tic with 8 racers) is repeated 1 tic in 8, staggered (it was 1 in 4). A bot shown on screen searches every tic. | Bots move very little in a few tics. **Trade-off:** the position numbers of far bots can update a few tics late. |
+| Each bot refreshes its distance to the finish line (two A* paths) 1 tic in 4, staggered by player. Human players refresh every tic. | The race position of a bot lags by at most 3 tics (under 0.1 s). **Trade-off:** a bot can be ranked a moment late around a close overtake. |
 | Human players search their waypoint 1 tic in 2, never while respawning or before they have a first waypoint. | One tic is 1/35 of a second; the next waypoint is found on the following tic. |
 | Bots that are not shown on screen have no dust, smoke or speed line particles (about 50 ms of thinker time per tic with 8 racers). Invincibility auras, items and shields are not touched. | Visual only, and those particles are not on screen. |
 
